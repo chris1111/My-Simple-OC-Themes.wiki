@@ -1,5 +1,3 @@
-Welcome to My Simple OC Themes wiki!
-
 Downloads Themes|
 :----|
 Themes for OpenCore 0.7.0 and Higher|
