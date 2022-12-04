@@ -12,7 +12,7 @@ Themes for OpenCore 0.7.0 and Higher|Older Themes for OpenCore 0.6.5 - 0.6.9
 
 ### First Use ➤  Change `Resources` in `EFI/OC`
 
-### Setup PickerVariant config.plist (OnLight themes as exemple)  ☞ [See config.plist](https://github.com/chris1111/My-Simple-OC-Themes/wiki/config1) 
+### Setup PickerVariant config.plist (OnLight themes as exemple)  ☞ [See config.plist](https://github.com/chris1111/My-Simple-OC-Themes/wiki/Setup-PickerVariant-config) 
 
 - Misc -> Boot -> PickerVariant: chris1111\OnLight
 - Misc -> Boot -> PickerAtributes: 17
