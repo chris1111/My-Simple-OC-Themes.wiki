@@ -2,7 +2,7 @@
 
 OpenCanopy Generator|
 :----|
-Create themes for use with OpenCore and OpenCanopy|
+Tools to create themes for use with OpenCore and OpenCanopy|
 
 ----------------------------------------------------------------------------
 
