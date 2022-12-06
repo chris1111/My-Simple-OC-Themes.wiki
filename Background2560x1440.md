@@ -1,1 +1,1 @@
-- Background ➤ Collections [2560x1440](Background2560x1440/) = ➤ [5120×2880]
+- Background ➤ Collections [2560x1440](https://github.com/chris1111/My-Simple-OC-Themes/tree/master/Background2560x1440) = ➤ [5120×2880]
