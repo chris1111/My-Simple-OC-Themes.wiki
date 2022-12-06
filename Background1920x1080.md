@@ -1,1 +1,0 @@
-- Background ➤ Collections [1920x1080](https://github.com/chris1111/My-Simple-OC-Themes/tree/master/Background1920x1080) = ➤ [3840×2160]
