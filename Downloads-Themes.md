@@ -7,6 +7,9 @@ Themes for OpenCore 0.7.0 and Higher|
 ⬇︎ View Boot screen and Downloads Themes OpenCore 0.7.0 and higher
 
 ---
+- Download ➤ [Flavours-Mountain](https://github.com/chris1111/My-Simple-OC-Themes/raw/master/Resources-0.7.0/Flavours-Mountain.zip)
+<img width="850" alt="1" src="https://github.com/chris1111/My-Simple-OC-Themes/raw/master/View%20Boot%200.7/Flavours-Mountain.png">
+
 - Download ➤ [Flavours-Wonderfull](https://github.com/chris1111/My-Simple-OC-Themes/raw/master/Resources-0.7.0/Flavours-Wonderfull.zip)
 <img width="850" alt="1" src="https://github.com/chris1111/My-Simple-OC-Themes/raw/master/View%20Boot%200.7/Flavours-Wonderfull.png">
 
