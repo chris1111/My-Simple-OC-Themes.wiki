@@ -4,14 +4,6 @@ Themes for OpenCore 0.7.0 and Higher|
 
 ----------------------------------------------------------------------------
 
-⬇︎ View Boot screen and Downloads Themes OpenCore 0.7.0 and higher
-
-Download|
-:----|
-Themes for OpenCore 0.7.0 and Higher|
-
----
-
 
 ⬇︎ View Boot screen and Downloads Themes OpenCore 0.7.0 and higher
 
